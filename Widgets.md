@@ -14,6 +14,13 @@ fastText is a library for learning of word embeddings and text classification cr
 
 #### Models
 [English model](https://fasttext.cc/docs/en/english-vectors.html) - 1 million word vectors trained on Wikipedia 2017, UMBC webbase corpus and statmt.org news dataset (16B tokens).
+
+### GloVe
+GloVe is an unsupervised learning algorithm for obtaining vector representations for words[3]. Training is performed on aggregated global word-word co-occurrence statistics from a corpus, and the resulting representations showcase interesting linear substructures of the word vector space.
+
+#### Models
+[English model](https://nlp.stanford.edu/projects/glove/) - Wikipedia 2014 + Gigaword 5 (6B tokens, 400K vocab, uncased, 50d, 100d, 200d, & 300d vectors, 822 MB download).
+
 # References
 [1]
 @ARTICLE{2013arXiv1301.3781M,
@@ -37,4 +44,13 @@ archivePrefix = {arXiv},
   author={Joulin, Armand and Grave, Edouard and Bojanowski, Piotr and Mikolov, Tomas},
   journal={arXiv preprint arXiv:1607.01759},
   year={2016}
+}
+[3]
+@inproceedings{pennington2014glove,
+  author = {Jeffrey Pennington and Richard Socher and Christopher D. Manning},
+  booktitle = {Empirical Methods in Natural Language Processing (EMNLP)},
+  title = {GloVe: Global Vectors for Word Representation},
+  year = {2014},
+  pages = {1532--1543},
+  url = {http://www.aclweb.org/anthology/D14-1162},
 }
