@@ -9,6 +9,11 @@ Word2vec is a group of related models that are used to produce word embeddings. 
 #### Models
 [English model](https://code.google.com/archive/p/word2vec/) - Pre-trained vectors trained on part of Google News dataset (about 100 billion words). The model contains 300-dimensional vectors for 3 million words and phrases.
 
+### fastText
+fastText is a library for learning of word embeddings and text classification created by Facebook's AI Research (FAIR) lab[2]. The model allows to create an unsupervised learning or supervised learning algorithm for obtaining vector representations for words.
+
+#### Models
+[English model](https://fasttext.cc/docs/en/english-vectors.html) - 1 million word vectors trained on Wikipedia 2017, UMBC webbase corpus and statmt.org news dataset (16B tokens).
 # References
 [1]
 @ARTICLE{2013arXiv1301.3781M,
@@ -25,4 +30,11 @@ archivePrefix = {arXiv},
  primaryClass = {cs.CL},
        adsurl = {https://ui.adsabs.harvard.edu/abs/2013arXiv1301.3781M},
       adsnote = {Provided by the SAO/NASA Astrophysics Data System}
+}
+[2]
+@article{joulin2016bag,
+  title={Bag of Tricks for Efficient Text Classification},
+  author={Joulin, Armand and Grave, Edouard and Bojanowski, Piotr and Mikolov, Tomas},
+  journal={arXiv preprint arXiv:1607.01759},
+  year={2016}
 }
