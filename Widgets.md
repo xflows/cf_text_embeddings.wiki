@@ -27,6 +27,13 @@ ELMo is a deep contextualized word representation that models both complex chara
 #### Models
 - [English model](https://tfhub.dev/google/elmo/2) - Embeddings from a language model trained on the 1 Billion Word Benchmark.
 
+### BERT
+BERT, or Bidirectional Encoder Representations from Transformers, is a new method of pre-training language representations which obtains state-of-the-art results on a wide array of Natural Language Processing (NLP) tasks[5].
+BERT is a method of pre-training language representations, meaning that we train a general-purpose "language understanding" model on a large text corpus (like Wikipedia), and then use that model for downstream NLP tasks that we care about (like question answering). BERT outperforms previous methods because it is the first unsupervised, deeply bidirectional system for pre-training NLP.
+
+#### Models
+- [Multilingual](https://github.com/google-research/bert/blob/master/multilingual.md) 104 languages, 12-layer, 768-hidden, 12-heads, 110M parameters. See the [list of languages](https://github.com/google-research/bert/blob/master/multilingual.md#list-of-languages) that the Multilingual model supports.
+
 # References
 [1]
 @ARTICLE{2013arXiv1301.3781M,
@@ -66,4 +73,21 @@ archivePrefix = {arXiv},
   title={Deep contextualized word representations},
   booktitle={Proc. of NAACL},
   year={2018}
+}
+[5]
+@ARTICLE{2018arXiv181004805D,
+       author = {{Devlin}, Jacob and {Chang}, Ming-Wei and {Lee}, Kenton and
+         {Toutanova}, Kristina},
+        title = "{BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding}",
+      journal = {arXiv e-prints},
+     keywords = {Computer Science - Computation and Language},
+         year = "2018",
+        month = "Oct",
+          eid = {arXiv:1810.04805},
+        pages = {arXiv:1810.04805},
+archivePrefix = {arXiv},
+       eprint = {1810.04805},
+ primaryClass = {cs.CL},
+       adsurl = {https://ui.adsabs.harvard.edu/abs/2018arXiv181004805D},
+      adsnote = {Provided by the SAO/NASA Astrophysics Data System}
 }
