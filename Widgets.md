@@ -32,7 +32,7 @@ BERT, or Bidirectional Encoder Representations from Transformers, is a new metho
 BERT is a method of pre-training language representations, meaning that we train a general-purpose "language understanding" model on a large text corpus (like Wikipedia), and then use that model for downstream NLP tasks that we care about (like question answering). BERT outperforms previous methods because it is the first unsupervised, deeply bidirectional system for pre-training NLP.
 
 #### Models
-- [Multilingual](https://github.com/google-research/bert/blob/master/multilingual.md) 104 languages, 12-layer, 768-hidden, 12-heads, 110M parameters. See the [list of languages](https://github.com/google-research/bert/blob/master/multilingual.md#list-of-languages) that the Multilingual model supports.
+- [Multilingual](https://github.com/google-research/bert/blob/master/multilingual.md) - 104 languages, 12-layer, 768-hidden, 12-heads, 110M parameters. See the [list of languages](https://github.com/google-research/bert/blob/master/multilingual.md#list-of-languages) that the Multilingual model supports.
 
 # References
 [1]
@@ -51,6 +51,7 @@ archivePrefix = {arXiv},
        adsurl = {https://ui.adsabs.harvard.edu/abs/2013arXiv1301.3781M},
       adsnote = {Provided by the SAO/NASA Astrophysics Data System}
 }
+
 [2]
 @article{joulin2016bag,
   title={Bag of Tricks for Efficient Text Classification},
@@ -58,6 +59,7 @@ archivePrefix = {arXiv},
   journal={arXiv preprint arXiv:1607.01759},
   year={2016}
 }
+
 [3]
 @inproceedings{pennington2014glove,
   author = {Jeffrey Pennington and Richard Socher and Christopher D. Manning},
@@ -67,6 +69,7 @@ archivePrefix = {arXiv},
   pages = {1532--1543},
   url = {http://www.aclweb.org/anthology/D14-1162},
 }
+
 [4]
 @inproceedings{Peters:2018,
   author={Peters, Matthew E. and  Neumann, Mark and Iyyer, Mohit and Gardner, Matt and Clark, Christopher and Lee, Kenton and Zettlemoyer, Luke},
@@ -74,6 +77,7 @@ archivePrefix = {arXiv},
   booktitle={Proc. of NAACL},
   year={2018}
 }
+
 [5]
 @ARTICLE{2018arXiv181004805D,
        author = {{Devlin}, Jacob and {Chang}, Ming-Wei and {Lee}, Kenton and
