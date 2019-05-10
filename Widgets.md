@@ -21,6 +21,12 @@ GloVe is an unsupervised learning algorithm for obtaining vector representations
 #### Models
 [English model](https://nlp.stanford.edu/projects/glove/) - Wikipedia 2014 + Gigaword 5 (6B tokens, 400K vocab, uncased, 50d, 100d, 200d, & 300d vectors, 822 MB download).
 
+### ELMo
+ELMo is a deep contextualized word representation that models both complex characteristics of word use (e.g., syntax and semantics), and how these uses vary across linguistic contexts[4]. These word vectors are learned functions of the internal states of a deep bidirectional language model (biLM), which is pre-trained on a large text corpus. They can be easily added to existing models and significantly improve the state of the art across a broad range of challenging NLP problems, including question answering, textual entailment and sentiment analysis.
+
+#### Models
+- [English model](https://tfhub.dev/google/elmo/2) - Embeddings from a language model trained on the 1 Billion Word Benchmark.
+
 # References
 [1]
 @ARTICLE{2013arXiv1301.3781M,
@@ -53,4 +59,11 @@ archivePrefix = {arXiv},
   year = {2014},
   pages = {1532--1543},
   url = {http://www.aclweb.org/anthology/D14-1162},
+}
+[4]
+@inproceedings{Peters:2018,
+  author={Peters, Matthew E. and  Neumann, Mark and Iyyer, Mohit and Gardner, Matt and Clark, Christopher and Lee, Kenton and Zettlemoyer, Luke},
+  title={Deep contextualized word representations},
+  booktitle={Proc. of NAACL},
+  year={2018}
 }
