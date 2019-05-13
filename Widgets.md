@@ -44,6 +44,13 @@ It is trained on a variety of data sources and a variety of tasks with the aim o
 #### Models
 - [English](https://tfhub.dev/google/universal-sentence-encoder/2) - The input is variable length English text and the output is a 512 dimensional vector. The universal-sentence-encoder model is trained with a deep averaging network (DAN) encoder.
 
+## Document based text embeddings
+
+### Doc2Vec
+Doc2vec is an unsupervised algorithm to generate vectors for sentence/paragraphs/documents[7]. The algorithm is an adaptation of Word2Vec which can generate vectors for words.
+
+#### Models
+
 # References
 [1]
 @ARTICLE{2013arXiv1301.3781M,
@@ -119,3 +126,19 @@ archivePrefix = {arXiv},
        eprint = {1803.11175},
  primaryClass = {cs.CL}
 }
+
+[7]
+@ARTICLE{2014arXiv1405.4053L,
+       author = {{Le}, Quoc V. and {Mikolov}, Tomas},
+        title = "{Distributed Representations of Sentences and Documents}",
+      journal = {arXiv e-prints},
+     keywords = {Computer Science - Computation and Language, Computer Science - Artificial Intelligence, Computer Science - Machine Learning},
+         year = "2014",
+        month = "May",
+          eid = {arXiv:1405.4053},
+        pages = {arXiv:1405.4053},
+archivePrefix = {arXiv},
+       eprint = {1405.4053},
+ primaryClass = {cs.CL},
+}
+
