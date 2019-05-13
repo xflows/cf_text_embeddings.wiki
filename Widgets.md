@@ -34,6 +34,16 @@ BERT is a method of pre-training language representations, meaning that we train
 #### Models
 - [Multilingual](https://github.com/google-research/bert/blob/master/multilingual.md) - 104 languages, 12-layer, 768-hidden, 12-heads, 110M parameters. See the [list of languages](https://github.com/google-research/bert/blob/master/multilingual.md#list-of-languages) that the Multilingual model supports.
 
+## Sentence based text embeddings
+
+### Universal Sentence Encoder
+The Universal Sentence Encoder encodes text into high dimensional vectors that can be used for text classification, semantic similarity, clustering and other natural language tasks[6].
+The model is trained and optimized for greater-than-word length text, such as sentences, phrases or short paragraphs. 
+It is trained on a variety of data sources and a variety of tasks with the aim of dynamically accommodating a wide variety of natural language understanding tasks. 
+
+#### Models
+- [English](https://tfhub.dev/google/universal-sentence-encoder/2) - The input is variable length English text and the output is a 512 dimensional vector. The universal-sentence-encoder model is trained with a deep averaging network (DAN) encoder.
+
 # References
 [1]
 @ARTICLE{2013arXiv1301.3781M,
@@ -94,4 +104,22 @@ archivePrefix = {arXiv},
  primaryClass = {cs.CL},
        adsurl = {https://ui.adsabs.harvard.edu/abs/2018arXiv181004805D},
       adsnote = {Provided by the SAO/NASA Astrophysics Data System}
+}
+
+[6]
+@ARTICLE{2018arXiv180311175C,
+       author = {{Cer}, Daniel and {Yang}, Yinfei and {Kong}, Sheng-yi and {Hua}, Nan and
+         {Limtiaco}, Nicole and {St. John}, Rhomni and {Constant}, Noah and
+         {Guajardo-Cespedes}, Mario and {Yuan}, Steve and {Tar}, Chris and
+         {Sung}, Yun-Hsuan and {Strope}, Brian and {Kurzweil}, Ray},
+        title = "{Universal Sentence Encoder}",
+      journal = {arXiv e-prints},
+     keywords = {Computer Science - Computation and Language},
+         year = "2018",
+        month = "Mar",
+          eid = {arXiv:1803.11175},
+        pages = {arXiv:1803.11175},
+archivePrefix = {arXiv},
+       eprint = {1803.11175},
+ primaryClass = {cs.CL}
 }
