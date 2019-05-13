@@ -58,9 +58,9 @@ Doc2vec is an unsupervised algorithm to generate vectors for sentence/paragraphs
 Embeddings Hub takes Annotated Document Corpus and an Embeddings widget(eg. Word2Vec) on the input and it produces embeddings on the output ([Orange Data Table](https://docs.biolab.si//3/data-mining-library/reference/data.table.html)).
 
 #### Parameters
-- *Token Annotation* - This is the type of Annotation instances, which mark parts of the document (e.g., words, sentences or a terms), which will be used for generating the vocabulary and the dataset. If empty, default widget annotation will be used.
-- *Aggregation method* - Combine token embeddings to a single vector by averaging or summation. ELMO and Doc2Vec do not support it.
-- *Weighting method* - Use no weights or weight each embedding vector by the TF-IDF of the word it represents.
+- **Token Annotation** - This is the type of Annotation instances, which mark parts of the document (e.g., words, sentences or a terms), which will be used for generating the vocabulary and the dataset. If empty, default widget annotation will be used.
+- **Aggregation method** - Combine token embeddings to a single vector by averaging or summation. ELMO and Doc2Vec do not support it.
+- **Weighting method** - Use no weights or weight each embedding vector by the TF-IDF of the word it represents.
 
 # References
 [1]
