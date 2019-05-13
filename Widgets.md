@@ -57,9 +57,7 @@ It is trained on a variety of data sources and a variety of tasks with the aim o
         pages = {arXiv:1301.3781},
 archivePrefix = {arXiv},
        eprint = {1301.3781},
- primaryClass = {cs.CL},
-       adsurl = {https://ui.adsabs.harvard.edu/abs/2013arXiv1301.3781M},
-      adsnote = {Provided by the SAO/NASA Astrophysics Data System}
+ primaryClass = {cs.CL}
 }
 
 [2]
@@ -101,9 +99,7 @@ archivePrefix = {arXiv},
         pages = {arXiv:1810.04805},
 archivePrefix = {arXiv},
        eprint = {1810.04805},
- primaryClass = {cs.CL},
-       adsurl = {https://ui.adsabs.harvard.edu/abs/2018arXiv181004805D},
-      adsnote = {Provided by the SAO/NASA Astrophysics Data System}
+ primaryClass = {cs.CL}
 }
 
 [6]
