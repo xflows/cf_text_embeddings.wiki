@@ -50,6 +50,7 @@ It is trained on a variety of data sources and a variety of tasks with the aim o
 Doc2vec is an unsupervised algorithm to generate vectors for sentence/paragraphs/documents[7]. The algorithm is an adaptation of Word2Vec which can generate vectors for words.
 
 #### Models
+- [English model](https://ibm.box.com/s/3f160t4xpuya9an935k84ig465gvymm2) - English Wikipedia Distributed Bag Of Words.
 
 # References
 [1]
