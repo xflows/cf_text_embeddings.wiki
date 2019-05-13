@@ -32,7 +32,7 @@ BERT, or Bidirectional Encoder Representations from Transformers, is a new metho
 BERT is a method of pre-training language representations, meaning that we train a general-purpose "language understanding" model on a large text corpus (like Wikipedia), and then use that model for downstream NLP tasks that we care about (like question answering). BERT outperforms previous methods because it is the first unsupervised, deeply bidirectional system for pre-training NLP.
 
 #### Models
-- [Multilingual](https://github.com/google-research/bert/blob/master/multilingual.md) - 104 languages, 12-layer, 768-hidden, 12-heads, 110M parameters. See the [list of languages](https://github.com/google-research/bert/blob/master/multilingual.md#list-of-languages) that the Multilingual model supports.
+- [Multilingual model](https://github.com/google-research/bert/blob/master/multilingual.md) - 104 languages, 12-layer, 768-hidden, 12-heads, 110M parameters. See the [list of languages](https://github.com/google-research/bert/blob/master/multilingual.md#list-of-languages) that the Multilingual model supports.
 
 ## Sentence based text embeddings
 
@@ -42,7 +42,7 @@ The model is trained and optimized for greater-than-word length text, such as se
 It is trained on a variety of data sources and a variety of tasks with the aim of dynamically accommodating a wide variety of natural language understanding tasks. 
 
 #### Models
-- [English](https://tfhub.dev/google/universal-sentence-encoder/2) - The input is variable length English text and the output is a 512 dimensional vector. The universal-sentence-encoder model is trained with a deep averaging network (DAN) encoder.
+- [English model](https://tfhub.dev/google/universal-sentence-encoder/2) - The input is variable length English text and the output is a 512 dimensional vector. The universal-sentence-encoder model is trained with a deep averaging network (DAN) encoder.
 
 ## Document based text embeddings
 
