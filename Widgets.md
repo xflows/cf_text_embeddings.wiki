@@ -60,7 +60,7 @@ Embeddings Hub takes Annotated Document Corpus and an Embeddings widget(eg. Word
 #### Parameters
 - **Token Annotation** - This is the type of Annotation instances, which mark parts of the document (e.g., words, sentences or a terms), which will be used for generating the vocabulary and the dataset. If empty, default widget annotation will be used.
 - **Aggregation method** - Combine token embeddings to a single vector by averaging or summation. ELMO and Doc2Vec do not support it.
-- **Weighting method** - Use no weights or weight each embedding vector by the TF-IDF of the word it represents.
+- **Weighting method** - Use no weights or weight each embedding vector by the TF-IDF of the word it represents[8].
 
 # References
 [1]
@@ -153,3 +153,12 @@ archivePrefix = {arXiv},
  primaryClass = {cs.CL},
 }
 
+[8]
+@inproceedings{inproceedings,
+author = {Zhao, Jiang and Lan, Man and Feng Tian, Jun},
+year = {2015},
+month = {01},
+pages = {117-122},
+title = {ECNU: Using Traditional Similarity Measurements and Word Embedding for Semantic Textual Similarity Estimation},
+doi = {10.18653/v1/S15-2021}
+}
