@@ -12,21 +12,26 @@ Example of two documents and two categories (positive and negative):
 ```
 
 Connect the widgets as shown on the image below.
+
 [[/images/document_acquisition.png |Document Acquisition]]
 
 In Load Document Corpus widget mark First words in a line (after optional title) with preceding exclamation (!) present labels. 
+
 [[/images/load_document_corpus.png |Load Document Corpus]]
 
 ## Document Tokenization
 Documents need to be tokenized to words to calculate word embeddings.
 
 Connect the Simple Tokenizer with Tokenizer Hub as shown below:
+
 [[/images/tokenization.png |Tokenization]]
+
 
 To split the document to words, select the Space Tokenizer.
 [[/images/simple_tokenizer.png | Simple Tokenizer]]
 
 Tokenizer Hub takes the TextBlock and it applies a tokenizer to produce annotations (Token in this example).
+
 [[/images/tokenizer_hub.png |Tokenizer Hub]]
 
 Sentence based text embeddings require sentence annotations. 
