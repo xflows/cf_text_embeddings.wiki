@@ -1,7 +1,6 @@
 # Widgets
 
 ## Word based text embeddings
-All of the text embeddings widgets have a language input which overrides the language setting of the widget.
 
 ### Word2Vec
 Word2vec is a group of related models that are used to produce word embeddings. These models are shallow, two-layer neural networks that are trained to reconstruct linguistic contexts of words. Word2vec takes as its input a large corpus of text and produces a vector space, typically of several hundred dimensions, with each unique word in the corpus being assigned a corresponding vector in the space. Word vectors are positioned in the vector space such that words that share common contexts in the corpus are located in close proximity to one another in the space[1].
@@ -61,6 +60,9 @@ Embeddings Hub takes Annotated Document Corpus and an Embeddings widget(eg. Word
 - **Token Annotation** - This is the type of Annotation instances, which mark parts of the document (e.g., words, sentences or a terms), which will be used for generating the vocabulary and the dataset. If empty, default widget annotation will be used.
 - **Aggregation method** - Combine token embeddings to a single vector by averaging or summation. ELMO and Doc2Vec do not support it.
 - **Weighting method** - Use no weights or weight each embedding vector by the TF-IDF of the word it represents[8].
+
+### Language
+Language widget selects the language of the embeddings model. It overrides the language parameter of the text embeddings widget.
 
 # References
 [1]
