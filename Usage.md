@@ -2,8 +2,8 @@
 
 ## Document Acquisition
 
-To load a file as an Annotated Document Corpus, each document should be in a new line.
-To do classification, each document should have a category before the text marked with an exclamation mark (!) and separated by a tab sign.
+To load a file as an Annotated Document Corpus, each document in a file should be in a new line.
+If your goal is classification, each document should have a category marked with an exclamation mark (!) and separated from the text by a tab sign.
 
 Example of two documents and two categories (positive and negative):
 ```
@@ -35,11 +35,11 @@ Tokenizer Hub takes the TextBlock and it applies a tokenizer to produce annotati
 [[/images/tokenizer_hub.png |Tokenizer Hub]]
 
 Sentence based text embeddings require sentence annotations. 
-Instead of Simple Tokenizer use Punkt Sentence Tokenizer and instead of Token type Sentence in Tokenizer Hub.
+Instead of Simple Tokenizer use Punkt Sentence Tokenizer and instead of Token type Sentence in Annotation to be produced.
 
 Document based text embeddings use TextBlock annotation which comes with Annotated Document Corpus by default, 
 so tokenization is not necessary.
 
-## Apply text embeddings
+## Calculate Text Embeddings
 
 ## Document Classification
