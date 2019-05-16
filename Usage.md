@@ -1,5 +1,7 @@
 # Usage
 
+[[/images/clowdflows_workflow.png |ClowdFlows Text Embeddings Workflow]]
+
 ## Document Acquisition
 
 To load a file as an Annotated Document Corpus, each document in a file should be in a new line.
