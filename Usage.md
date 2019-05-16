@@ -43,5 +43,14 @@ Document based text embeddings use TextBlock annotation which comes with Annotat
 so tokenization is not necessary.
 
 ## Calculate Text Embeddings
+To calculate Text Embeddings, select the embeddings method (ELMo in this example) and connect the widgets as in the image below.
+[[/images/calculate_text_embeddings.png |Tokenizer Hub]]
 
-## Document Classification
+
+Embeddings method has only the language parameter, which shows available models for the selected method.
+[[/images/elmo.png |Tokenizer Hub]]
+
+In the Embeddings Hub, select the correct Annotation with Token Annotation parameter (The one you defined in Tokenizer Hub or TextBlock for document based embeddings).
+[[/images/embeddings_hub.png |Tokenizer Hub]]
+
+## Evaluate Embeddings
