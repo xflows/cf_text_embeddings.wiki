@@ -30,6 +30,7 @@ Connect the Simple Tokenizer with Tokenizer Hub as shown below:
 
 
 To split the document to words, select the Space Tokenizer.
+
 [[/images/simple_tokenizer.png | Simple Tokenizer]]
 
 Tokenizer Hub takes the TextBlock and it applies a tokenizer to produce annotations (Token in this example).
@@ -44,13 +45,15 @@ so tokenization is not necessary.
 
 ## Calculate Text Embeddings
 To calculate Text Embeddings, select the embeddings method (ELMo in this example) and connect the widgets as in the image below.
+
 [[/images/calculate_text_embeddings.png |Tokenizer Hub]]
 
-
 Embeddings method has only the language parameter, which shows available models for the selected method.
+
 [[/images/elmo.png |Tokenizer Hub]]
 
 In the Embeddings Hub, select the correct Annotation with Token Annotation parameter (The one you defined in Tokenizer Hub or TextBlock for document based embeddings).
+
 [[/images/embeddings_hub.png |Tokenizer Hub]]
 
 ## Evaluate Embeddings
