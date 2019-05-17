@@ -60,4 +60,4 @@ In the Embeddings Hub, select the correct Annotation with Token Annotation param
 To evaluate or compare the performance of text embeddings methods, you have multiple options. 
 On the image below, we show how to use Cross Validation with Logistic Regression to calculate Classification Accuracy of the model on a given dataset.
 
-[[/images/evalute_embeddings.png |Evaluate embeddings ]
+[[/images/evaluate_embeddings.png |Evaluate embeddings ]
