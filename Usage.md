@@ -52,8 +52,12 @@ Embeddings method has only the language parameter, which shows available models 
 
 [[/images/elmo.png |Tokenizer Hub]]
 
-In the Embeddings Hub, select the correct Annotation with Token Annotation parameter (The one you defined in Tokenizer Hub or TextBlock for document based embeddings).
+In the Embeddings Hub, select the correct Annotation with Token Annotation parameter (the one you defined in Tokenizer Hub or use TextBlock for document based embeddings).
 
 [[/images/embeddings_hub.png |Tokenizer Hub]]
 
 ## Evaluate Embeddings
+To evaluate or compare the performance of text embeddings methods, you have multiple options. 
+On the image below, we show how to use Cross Validation with Logistic Regression to calculate Classification Accuracy of the model on a given dataset.
+
+[[/images/evalute_embeddings.png |Evaluate embeddings ]
