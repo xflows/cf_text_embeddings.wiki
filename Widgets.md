@@ -7,31 +7,55 @@ Word2vec is a group of related models that are used to produce word embeddings. 
 
 #### Models
 - [English model](https://code.google.com/archive/p/word2vec/) - Pre-trained vectors trained on part of Google News dataset (about 100 billion words). The model contains 300-dimensional vectors for 3 million words and phrases.
+- [German model](http://vectors.nlpl.eu/repository/#) - Word2Vec Continuous Skipgram model trained on German CoNLL17 corpus. The model contains 100-dimensional vectors for 4946997 words and phrases.
+- [Spanish model](https://github.com/dccuchile/spanish-word-embeddings) - Word2Vec model trained on Spanish Billion Word Corpus. The model contains 300-dimensional vectors for 1000653 words and phrases.
+- [Russian model](http://vectors.nlpl.eu/repository/#) - Word2Vec Continuous Skipgram model trained on Russian CoNLL17 corpus. The model contains 100-dimensional vectors for 3338424 words and phrases.
+- [Latvian model](http://vectors.nlpl.eu/repository/#) - Word2Vec Continuous Skipgram model trained on Latvian CoNLL17 corpus. The model contains 100-dimensional vectors for 560445 words and phrases.
+- [Estonian model](http://vectors.nlpl.eu/repository/#) - Word2Vec Continuous Skipgram model trained on Estonian CoNLL17 corpus. The model contains 100-dimensional vectors for 926795 words and phrases.
+- [Croatian model](http://vectors.nlpl.eu/repository/#) - Word2Vec Continuous Skipgram model trained on Croatian CoNLL17 corpus. The model contains 100-dimensional vectors for 928316 words and phrases.
+- [Slovenian model](http://vectors.nlpl.eu/repository/#) - Word2Vec Continuous Skipgram model trained on Slovenian CoNLL17 corpus. The model contains 100-dimensional vectors for 706835 words and phrases.
 
 ### fastText
 fastText is a library for learning of word embeddings and text classification created by Facebook's AI Research (FAIR) lab[2]. The model allows to create an unsupervised learning or supervised learning algorithm for obtaining vector representations for words.
 
 #### Models
-- [English model](https://fasttext.cc/docs/en/english-vectors.html) - 1 million word vectors trained on Wikipedia 2017, UMBC webbase corpus and statmt.org news dataset (16B tokens).
+- [English model](https://github.com/facebookresearch/MUSE) - fastText Wikipedia supervised word embeddings, aligned in a single vector space. The model contains 300-dimensional vectors.
+- [German model](https://github.com/facebookresearch/MUSE) - fastText Wikipedia supervised word embeddings, aligned in a single vector space. The model contains 300-dimensional vectors.
+- [Spanish model](https://github.com/facebookresearch/MUSE) - fastText Wikipedia supervised word embeddings, aligned in a single vector space. The model contains 300-dimensional vectors.
+- [Russian model](https://github.com/facebookresearch/MUSE) - fastText Wikipedia supervised word embeddings, aligned in a single vector space. The model contains 300-dimensional vectors.
+- [Lithuanian model](https://fasttext.cc/docs/en/crawl-vectors.html) - trained on Common Crawl and Wikipedia using fastText. The model contains 300-dimensional vectors.
+- [Latvian model](https://fasttext.cc/docs/en/crawl-vectors.html) - trained on Common Crawl and Wikipedia using fastText. The model contains 300-dimensional vectors.
+- [Estonian model](https://github.com/facebookresearch/MUSE) - fastText Wikipedia supervised word embeddings, aligned in a single vector space. The model contains 300-dimensional vectors.
+- [Croatian model](https://github.com/facebookresearch/MUSE) - fastText Wikipedia supervised word embeddings, aligned in a single vector space. The model contains 300-dimensional vectors.
+- [Slovenian model](https://github.com/facebookresearch/MUSE) - fastText Wikipedia supervised word embeddings, aligned in a single vector space. The model contains 300-dimensional vectors.
 
 ### GloVe
 GloVe is an unsupervised learning algorithm for obtaining vector representations for words[3]. Training is performed on aggregated global word-word co-occurrence statistics from a corpus, and the resulting representations showcase interesting linear substructures of the word vector space.
 
 #### Models
-- [English model](https://nlp.stanford.edu/projects/glove/) - Wikipedia 2014 + Gigaword 5 (6B tokens, 400K vocab, uncased, 50d, 100d, 200d, & 300d vectors, 822 MB download).
+- [English model](https://nlp.stanford.edu/projects/glove/) - Wikipedia 2014 + Gigaword 5. The model contains 300-dimensional vectors.
+- [German model](https://deepset.ai/german-word-embeddings) - German Wikipedia. The model contains 300-dimensional vectors.
+- [Spanish model]('https://github.com/dccuchile/spanish-word-embeddings') - GloVe model trained on Spanish Billion Word Corpus. The model contains 300-dimensional vectors for 855380 words and phrases.
 
 ### ELMo
 ELMo is a deep contextualized word representation that models both complex characteristics of word use (e.g., syntax and semantics), and how these uses vary across linguistic contexts[4]. These word vectors are learned functions of the internal states of a deep bidirectional language model (biLM), which is pre-trained on a large text corpus. They can be easily added to existing models and significantly improve the state of the art across a broad range of challenging NLP problems, including question answering, textual entailment and sentiment analysis.
 
 #### Models
-- [English model](https://tfhub.dev/google/elmo/2) - Embeddings from a language model trained on the 1 Billion Word Benchmark.
+- [English model](http://vectors.nlpl.eu/repository/#) -ELMo model trained on English CoNLL17 corpus. The model contains 1024-dimensional vectors.
+- [German model](http://vectors.nlpl.eu/repository/#) - ELMo model trained on German CoNLL17 corpus. The model contains 1024-dimensional vectors.
+- [Spanish model](http://vectors.nlpl.eu/repository/#) - ELMo model trained on Spanish CoNLL17 corpus. The model contains 1024-dimensional vectors.
+- [Russian model](http://vectors.nlpl.eu/repository/#) - ELMo model trained on Russian CoNLL17 corpus. The model contains 1024-dimensional vectors.
+- [Latvian model](http://vectors.nlpl.eu/repository/#) -  ELMo model trained on Latvian CoNLL17 corpus. The model contains 1024-dimensional vectors.
+- [Estonian model](http://vectors.nlpl.eu/repository/#) - ELMo model trained on Estonian CoNLL17 corpus. The model contains 1024-dimensional vectors.
+- [Croatian model](http://vectors.nlpl.eu/repository/#) - ELMo model trained on Croatian CoNLL17 corpus. The model contains 1024-dimensional vectors.
+- [Slovenian model](http://vectors.nlpl.eu/repository/#) - ELMo model trained on Slovenian CoNLL17 corpus. The model contains 1024-dimensional vectors.
 
 ### BERT
 BERT, or Bidirectional Encoder Representations from Transformers, is a new method of pre-training language representations which obtains state-of-the-art results on a wide array of Natural Language Processing (NLP) tasks[5].
 BERT is a method of pre-training language representations, meaning that we train a general-purpose "language understanding" model on a large text corpus (like Wikipedia), and then use that model for downstream NLP tasks that we care about (like question answering). BERT outperforms previous methods because it is the first unsupervised, deeply bidirectional system for pre-training NLP.
 
 #### Models
-- [Multilingual model](https://github.com/google-research/bert/blob/master/multilingual.md) - 104 languages, 12-layer, 768-hidden, 12-heads, 110M parameters. See the [list of languages](https://github.com/google-research/bert/blob/master/multilingual.md#list-of-languages) that the Multilingual model supports.
+- [Multilingual model](https://github.com/google-research/bert/blob/master/multilingual.md) - 104 languages. The model outputs 768-dimensional vectors for each word. See the [list of languages](https://github.com/google-research/bert/blob/master/multilingual.md#list-of-languages) that the Multilingual model supports.
 
 ## Sentence based text embeddings
 
@@ -41,15 +65,17 @@ The model is trained and optimized for greater-than-word length text, such as se
 It is trained on a variety of data sources and a variety of tasks with the aim of dynamically accommodating a wide variety of natural language understanding tasks. 
 
 #### Models
-- [English model](https://tfhub.dev/google/universal-sentence-encoder/2) - The input is variable length English text and the output is a 512 dimensional vector. The universal-sentence-encoder model is trained with a deep averaging network (DAN) encoder.
+- [English model](https://tfhub.dev/google/universal-sentence-encoder/2) - The input is variable length English text and the output is a 512 dimensional vector. 
+- [German model](https://tfhub.dev/google/universal-sentence-encoder-xling/en-de/1) - The input to the module is variable length English or German text and the output is a 512 dimensional vector.
+- [Spanish model](https://tfhub.dev/google/universal-sentence-encoder-xling/en-es/1) - The input to the module is variable length English or Spanish text and the output is a 512 dimensional vector.
 
 ## Document based text embeddings
 
 ### Doc2Vec
-Doc2vec is an unsupervised algorithm to generate vectors for sentence/paragraphs/documents[7]. The algorithm is an adaptation of Word2Vec which can generate vectors for words.
+Doc2vec is an unsupervised algorithm to generate vectors for sentence/paragraphs/documents[7]. The algorithm is an adaptation of Word2Vec which can generate vectors for words. 
 
 #### Models
-- [English model](https://ibm.box.com/s/3f160t4xpuya9an935k84ig465gvymm2) - English Wikipedia Distributed Bag Of Words.
+- [English model](https://github.com/jhlau/doc2vec) - Doc2Vec is trained on English Wikipedia Distributed Bag Of Words. The model outputs 300-dimensional vectors for each document.
 
 ## Other widgets
 
