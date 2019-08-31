@@ -35,7 +35,7 @@ GloVe is an unsupervised learning algorithm for obtaining vector representations
 #### Models
 - [English model](https://nlp.stanford.edu/projects/glove/) - Wikipedia 2014 + Gigaword 5. The model contains 300-dimensional vectors.
 - [German model](https://deepset.ai/german-word-embeddings) - German Wikipedia. The model contains 300-dimensional vectors.
-- [Spanish model]('https://github.com/dccuchile/spanish-word-embeddings') - GloVe model trained on Spanish Billion Word Corpus. The model contains 300-dimensional vectors for 855380 words and phrases.
+- [Spanish model](https://github.com/dccuchile/spanish-word-embeddings) - GloVe model trained on Spanish Billion Word Corpus. The model contains 300-dimensional vectors for 855380 words and phrases.
 
 ### ELMo
 ELMo is a deep contextualized word representation that models both complex characteristics of word use (e.g., syntax and semantics), and how these uses vary across linguistic contexts[4]. These word vectors are learned functions of the internal states of a deep bidirectional language model (biLM), which is pre-trained on a large text corpus. They can be easily added to existing models and significantly improve the state of the art across a broad range of challenging NLP problems, including question answering, textual entailment and sentiment analysis.
