@@ -105,7 +105,7 @@ np.save('x2.npy', x)
 
 ### Import Dataset
 The Import Dataset widget takes two files on the input: `x.npy` is a numpy array with the features and `y.npy` is a numpy array with labels.
-The widget produces a embeddings dataset on the output, which is the save as output of Embeddings Hub widget.
+The widget produces an embeddings dataset on the output, which is the same as the output of Embeddings Hub widget.
 
 # References
 [1]
