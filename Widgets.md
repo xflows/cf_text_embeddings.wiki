@@ -90,6 +90,23 @@ Embeddings Hub takes Annotated Document Corpus and an Embeddings widget(eg. Word
 ### Language
 Language widget selects the language of the embeddings model. It overrides the language parameter of the text embeddings widget.
 
+### Export Dataset
+The Export Dataset widget takes on the input the dataset produced by the Embeddings Hub and it opens up a popup dialog with a link to the file archive.
+The file archive contains two files: `x.npy` and `y.npy`, which are features and labels, respectively. 
+You can transform features (eg. the code snippet below) and import the dataset with Import Dataset widget.
+
+```
+import numpy as np
+
+x = np.load('x.npy')
+x += 2  #  feature transformation
+np.save('x2.npy', x)
+```
+
+### Import Dataset
+The Import Dataset widget takes two files on the input: `x.npy` is a numpy array with the features and `y.npy` is a numpy array with labels.
+The widget produces a embeddings dataset on the output, which is the save as output of Embeddings Hub widget.
+
 # References
 [1]
 @ARTICLE{2013arXiv1301.3781M,
