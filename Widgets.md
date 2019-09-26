@@ -57,6 +57,15 @@ BERT is a method of pre-training language representations, meaning that we train
 #### Models
 - [Multilingual model](https://github.com/google-research/bert/blob/master/multilingual.md) - 104 languages. The model outputs 768-dimensional vectors for each word. See the [list of languages](https://github.com/google-research/bert/blob/master/multilingual.md#list-of-languages) that the Multilingual model supports.
 
+### LSI
+Latent semantic indexing (LSI) is an indexing and retrieval method that uses a mathematical technique called singular value decomposition (SVD) to identify patterns in the relationships between the terms and concepts contained in an unstructured collection of text.
+LSI is based on the principle that words that are used in the same contexts tend to have similar meanings.
+A key feature of LSI is its ability to extract the conceptual content of a body of text by establishing associations between those terms that occur in similar contexts[9].
+
+#### Parameters
+- **Number of topics** -  Number of requested factors (latent dimensions), 200 by default.
+- **Decay** - Weight of existing observations relatively to new ones.
+
 ## Sentence based text embeddings
 
 ### Universal Sentence Encoder
@@ -206,4 +215,21 @@ month = {01},
 pages = {117-122},
 title = {ECNU: Using Traditional Similarity Measurements and Word Embedding for Semantic Textual Similarity Estimation},
 doi = {10.18653/v1/S15-2021}
+
+[9]
+@ARTICLE{2011arXiv1102.5597R,
+       author = {{{\v{R}}eh\{{\r{u}}\}{\v{r}}ek}, Radim},
+        title = "{Fast and Faster: A Comparison of Two Streamed Matrix Decomposition Algorithms}",
+      journal = {arXiv e-prints},
+     keywords = {Computer Science - Numerical Analysis, Computer Science - Machine Learning},
+         year = "2011",
+        month = "Feb",
+          eid = {arXiv:1102.5597},
+        pages = {arXiv:1102.5597},
+archivePrefix = {arXiv},
+       eprint = {1102.5597},
+ primaryClass = {cs.NA},
+       adsurl = {https://ui.adsabs.harvard.edu/abs/2011arXiv1102.5597R},
+      adsnote = {Provided by the SAO/NASA Astrophysics Data System}
+}
 }
