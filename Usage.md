@@ -42,13 +42,13 @@ To calculate Text Embeddings, select the embeddings method (ELMo in this example
 
 [[/images/calculate_text_embeddings.png |Tokenizer Hub]]
 
-Embeddings method has only the language parameter, which shows available models for the selected method.
+Elmo has Language and Aggregation Method parameters. 
+Language select box lists supported languages for embeddings method.
+Not all embeddings method support the same languages, some of them are multilingual (BERT).
+Aggregation method specifies how words or sentences embeddings are combined to a document embedding. 
+Sum and average are available.
 
-[[/images/elmo.png |Tokenizer Hub]]
-
-In the Embeddings Hub, select the correct Annotation with Token Annotation parameter (the one you defined in Tokenizer Hub or use TextBlock for document based embeddings).
-
-[[/images/embeddings_hub.png |Tokenizer Hub]]
+[[/images/elmo.png |Elmo]]
 
 ## Evaluate Embeddings
 To evaluate or compare the performance of text embeddings methods, you have multiple options. 
