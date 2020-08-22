@@ -102,13 +102,26 @@ Doc2vec is an unsupervised algorithm to generate vectors for sentence/paragraphs
 
 ## Other widgets
 
-### Embeddings Hub
-Embeddings Hub takes Annotated Document Corpus and an Embeddings widget(eg. Word2Vec) on the input and it produces embeddings on the output ([Orange Data Table](https://docs.biolab.si//3/data-mining-library/reference/data.table.html)).
+### Tokenizers
+Tokenizers tokenize document text to words or sentences.
 
-#### Parameters
-- **Token Annotation** - This is the type of Annotation instances, which mark parts of the document (e.g., words, sentences or a terms), which will be used for generating the vocabulary and the dataset. If empty, default widget annotation will be used.
-- **Aggregation method** - Combine token embeddings to a single vector by averaging or summation. ELMO and Doc2Vec do not support it.
-- **Weighting method** - Use no weights or weight each embedding vector by the TF-IDF of the word it represents[8].
+#### Regex Word Tokenizer
+The regex word tokenizer is a simple tokenizer that tokenizes a document with '\w+' regex to words. It can also transform document text to lowercase.
+
+#### Tok Tok Word Tokenizer
+The tok-tok tokenizer is a simple, general tokenizer, where the input has one
+sentence per line; thus only final period is tokenized.
+
+Tok-tok has been tested on, and gives reasonably good results for English,
+Persian, Russian, Czech, French, German, Vietnamese, Tajik, and a few others.
+The input should be in UTF-8 encoding.
+
+#### Punkt Sentence Tokenizer
+This tokenizer divides a text into a list of sentences
+by using an unsupervised algorithm to build a model for abbreviation
+words, collocations, and words that start sentences.  It must be
+trained on a large collection of plaintext in the target language
+before it can be used.
 
 ### Language
 Language widget selects the language of the embeddings model. It overrides the language parameter of the text embeddings widget.
