@@ -29,19 +29,13 @@ fastText is a library for learning of word embeddings and text classification cr
 - [Croatian model](https://github.com/facebookresearch/MUSE) - fastText Wikipedia supervised word embeddings, aligned in a single vector space. The model contains 300-dimensional vectors.
 - [Slovenian model](https://github.com/facebookresearch/MUSE) - fastText Wikipedia supervised word embeddings, aligned in a single vector space. The model contains 300-dimensional vectors.
 
-### fastText Croatian
-
-#### Models
+#### fastText Croatian
 - [Croatian](https://www.clarin.si/repository/xmlui/handle/11356/1205) CLARIN.SI-embed.hr contains word embeddings induced from a large collection of Croatian texts composed of the Croatian web corpus hrWaC and a 400-million-token-heavy collection of newspaper texts. 
 
-### fastText Embeddia
-
-#### Models
+#### fastText Embeddia
 - [Embeddia](https://kt-cloud.ijs.si/index.php/apps/files/?dir=/embeddia/Data/embeddings_models/fastText&fileid=156407) fastText model trained for Embeddia project.
 
-### fastText Slovenian
-
-#### Models
+#### fastText Slovenian
 - [Slovenian](https://www.clarin.si/repository/xmlui/handle/11356/1204) CLARIN.SI-embed.sl contains word embeddings induced from a large collection of Slovene texts composed of existing corpora of Slovene, e.g GigaFida, Janes, KAS, slWaC etc.  
 
 ### GloVe
@@ -70,7 +64,12 @@ BERT, or Bidirectional Encoder Representations from Transformers, is a new metho
 BERT is a method of pre-training language representations, meaning that we train a general-purpose "language understanding" model on a large text corpus (like Wikipedia), and then use that model for downstream NLP tasks that we care about (like question answering). BERT outperforms previous methods because it is the first unsupervised, deeply bidirectional system for pre-training NLP.
 
 #### Models
-- [Multilingual model](https://github.com/google-research/bert/blob/master/multilingual.md) - 104 languages. The model outputs 768-dimensional vectors for each word. See the [list of languages](https://github.com/google-research/bert/blob/master/multilingual.md#list-of-languages) that the Multilingual model supports.
+- [bert-base-multilingual-uncased](https://huggingface.co/transformers/pretrained_models.html) - 12-layer, 768-hidden, 12-heads, 110M parameters. Trained on lower-cased text in the top 102 languages with the largest Wikipedias.
+- [bert-base-uncased](https://huggingface.co/transformers/pretrained_models.html) - bert-base-uncased - 12-layer, 768-hidden, 12-heads, 110M parameters. Trained on lower-cased English text.
+- [distilbert-base-multilingual-cased](https://huggingface.co/transformers/pretrained_models.html) -  Distil* is a class of compressed models that started with DistilBERT. DistilBERT stands for Distillated-BERT. DistilBERT is a small, fast, cheap and light Transformer model based on Bert architecture.
+
+#### Bert Embeddia
+- [CroSloEngualBert](https://www.clarin.si/repository/xmlui/handle/11356/1317) - Trilingual BERT (Bidirectional Encoder Representations from Transformers) model, trained on Croatian, Slovenian, and English data. State of the art tool representing words/tokens as contextually dependent word embeddings, used for various NLP classification tasks by finetuning the model end-to-end. CroSloEngual BERT are neural network weights and configuration files in pytorch format (ie. to be used with pytorch library).
 
 ### LSI
 Latent semantic indexing (LSI) is an indexing and retrieval method that uses a mathematical technique called singular value decomposition (SVD) to identify patterns in the relationships between the terms and concepts contained in an unstructured collection of text.
