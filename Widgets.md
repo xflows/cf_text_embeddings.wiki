@@ -4,19 +4,20 @@
 
 ### Load Corpus from CSV
 The Load Corpus from CSV widget loads a file and extracts the document texts and labels into two lists.
-You can specify to skip the first header row and specify the delimiter. In the case of tab-separated file, use \t as a delimiter.  
-You can also define the text and label columns (counting columns starts with 1). 
+
+You can specify the text and label columns (counting columns starts with 1). 
+You can also specify to skip the first header row and specify the delimiter. In the case of a tab-separated file, use \t as a delimiter.
 
 
 ### Create Dataset
-The Create Dataset widget combines embeddings and labels to a dataset. The output is Orange Data Table.
+The Create Dataset widget combines embeddings (output of embeddings models) and labels to a dataset. The output is the Orange Data Table.
 
 ### Import Dataset
-The Import Dataset widget takes two files as arguments: `x.npy` is a numpy array with the features and `y.npy` is a numpy array with labels.
-The widget produces the dataset on the output, which is the same as the output Create Dataset widget.
+The Import Dataset widget takes two files as arguments: `x.npy` is a numpy array with the embeddings and `y.npy` is a numpy array with labels.
+The widget produces the dataset on the output, which is the same as the output of Create Dataset widget.
 
 ### Export Dataset
-The Export Dataset widget takes on the input the dataset and it opens up a popup dialog with a link to the file archive.
+The Export Dataset widget takes the dataset on the input and it opens up a popup dialog with a link to the file archive.
 The file archive contains two files: `x.npy` and `y.npy`, which are features and labels, respectively. 
 You can transform features (eg. the code snippet below) and reupload the dataset with Import Dataset widget.
 
