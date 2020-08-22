@@ -1,5 +1,33 @@
 # Widgets
 
+## Input and output
+
+### Load Corpus from CSV
+The Load Corpus from CSV widget loads a file and extracts the document texts and labels into two lists.
+You can specify to skip the first header row and specify the delimiter. In the case of tab-separated file, use \t as a delimiter.  
+You can also define the text and label columns (counting columns starts with 1). 
+
+
+### Create Dataset
+The Create Dataset widget combines embeddings and labels to a dataset. The output is Orange Data Table.
+
+### Import Dataset
+The Import Dataset widget takes two files as arguments: `x.npy` is a numpy array with the features and `y.npy` is a numpy array with labels.
+The widget produces the dataset on the output, which is the same as the output Create Dataset widget.
+
+### Export Dataset
+The Export Dataset widget takes on the input the dataset and it opens up a popup dialog with a link to the file archive.
+The file archive contains two files: `x.npy` and `y.npy`, which are features and labels, respectively. 
+You can transform features (eg. the code snippet below) and reupload the dataset with Import Dataset widget.
+
+```
+import numpy as np
+
+x = np.load('x.npy')
+x += 2  #  feature transformation
+np.save('x2.npy', x)
+```
+
 ## Word based text embeddings
 
 ### Word2Vec
@@ -100,15 +128,14 @@ Doc2vec is an unsupervised algorithm to generate vectors for sentence/paragraphs
 #### Models
 - [English model](https://github.com/jhlau/doc2vec) - Doc2Vec is trained on English Wikipedia Distributed Bag Of Words. The model outputs 300-dimensional vectors for each document.
 
-## Other widgets
 
-### Tokenizers
+## Tokenizers
 Tokenizers tokenize document text to words or sentences.
 
-#### Regex Word Tokenizer
+### Regex Word Tokenizer
 The regex word tokenizer is a simple tokenizer that tokenizes a document with '\w+' regex to words. It can also transform document text to lowercase.
 
-#### Tok Tok Word Tokenizer
+### Tok Tok Word Tokenizer
 The tok-tok tokenizer is a simple, general tokenizer, where the input has one
 sentence per line; thus only final period is tokenized.
 
@@ -116,32 +143,22 @@ Tok-tok has been tested on, and gives reasonably good results for English,
 Persian, Russian, Czech, French, German, Vietnamese, Tajik, and a few others.
 The input should be in UTF-8 encoding.
 
-#### Punkt Sentence Tokenizer
+### Punkt Sentence Tokenizer
 This tokenizer divides a text into a list of sentences
 by using an unsupervised algorithm to build a model for abbreviation
 words, collocations, and words that start sentences.  It must be
 trained on a large collection of plaintext in the target language
 before it can be used.
 
+## Other widgets
+
+### Token Filtering
+Token Filtering widget filters uninformative characters. The default filter filters: !, ", #, $, %, &, "", (, ), *, +, ,', -, ., /, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, :, ;, <, =, >, ?, @, [, \, ], ^, _, {, |, }.
+You can specify custom tokens to filter, which need to be separated by a new line. Custom tokens override the default filter.
+
 ### Language
 Language widget selects the language of the embeddings model. It overrides the language parameter of the text embeddings widget.
 
-### Export Dataset
-The Export Dataset widget takes on the input the dataset produced by the Embeddings Hub and it opens up a popup dialog with a link to the file archive.
-The file archive contains two files: `x.npy` and `y.npy`, which are features and labels, respectively. 
-You can transform features (eg. the code snippet below) and import the dataset with Import Dataset widget.
-
-```
-import numpy as np
-
-x = np.load('x.npy')
-x += 2  #  feature transformation
-np.save('x2.npy', x)
-```
-
-### Import Dataset
-The Import Dataset widget takes two files on the input: `x.npy` is a numpy array with the features and `y.npy` is a numpy array with labels.
-The widget produces an embeddings dataset on the output, which is the same as the output of Embeddings Hub widget.
 
 # References
 [1]
