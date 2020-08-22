@@ -29,6 +29,21 @@ fastText is a library for learning of word embeddings and text classification cr
 - [Croatian model](https://github.com/facebookresearch/MUSE) - fastText Wikipedia supervised word embeddings, aligned in a single vector space. The model contains 300-dimensional vectors.
 - [Slovenian model](https://github.com/facebookresearch/MUSE) - fastText Wikipedia supervised word embeddings, aligned in a single vector space. The model contains 300-dimensional vectors.
 
+### fastText Croatian
+
+#### Models
+- [Croatian](https://www.clarin.si/repository/xmlui/handle/11356/1205) CLARIN.SI-embed.hr contains word embeddings induced from a large collection of Croatian texts composed of the Croatian web corpus hrWaC and a 400-million-token-heavy collection of newspaper texts. 
+
+### fastText Embeddia
+
+#### Models
+- [Embeddia](https://kt-cloud.ijs.si/index.php/apps/files/?dir=/embeddia/Data/embeddings_models/fastText&fileid=156407) fastText model trained for Embeddia project.
+
+### fastText Slovenian
+
+#### Models
+- [Slovenian](https://www.clarin.si/repository/xmlui/handle/11356/1204) CLARIN.SI-embed.sl contains word embeddings induced from a large collection of Slovene texts composed of existing corpora of Slovene, e.g GigaFida, Janes, KAS, slWaC etc.  
+
 ### GloVe
 GloVe is an unsupervised learning algorithm for obtaining vector representations for words[3]. Training is performed on aggregated global word-word co-occurrence statistics from a corpus, and the resulting representations showcase interesting linear substructures of the word vector space.
 
