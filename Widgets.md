@@ -62,7 +62,8 @@ fastText is a library for learning of word embeddings and text classification cr
 - [Croatian](https://www.clarin.si/repository/xmlui/handle/11356/1205) CLARIN.SI-embed.hr contains word embeddings induced from a large collection of Croatian texts composed of the Croatian web corpus hrWaC and a 400-million-token-heavy collection of newspaper texts. 
 
 #### fastText Embeddia
-- [Embeddia](https://kt-cloud.ijs.si/index.php/apps/files/?dir=/embeddia/Data/embeddings_models/fastText&fileid=156407) fastText model trained for Embeddia project.
+- [Embeddia](https://kt-cloud.ijs.si/index.php/apps/files/?dir=/embeddia/Data/embeddings_models/fastText&fileid=156407) fastText embeddings trained on Slovenian Gigafida 2.0 corpus. A skipgram model was trained with default hyperparameters on 8 threads, except for the following two changes: dim parameter was set to 300 and minCount parameter was set to 20. That is, we calculated 300-dimensional word vectors of every word that appears at least 20 times in the corpus.
+Each line in the .vec file consists of the word, followed by the 300 dimensional vector, all fields are space separated. The first line (642655 300) tells, there are 642655 word vectors of 300 dimensions..
 
 #### fastText Slovenian
 - [Slovenian](https://www.clarin.si/repository/xmlui/handle/11356/1204) CLARIN.SI-embed.sl contains word embeddings induced from a large collection of Slovene texts composed of existing corpora of Slovene, e.g GigaFida, Janes, KAS, slWaC etc.  
@@ -79,7 +80,7 @@ GloVe is an unsupervised learning algorithm for obtaining vector representations
 ELMo is a deep contextualized word representation that models both complex characteristics of word use (e.g., syntax and semantics), and how these uses vary across linguistic contexts[4]. These word vectors are learned functions of the internal states of a deep bidirectional language model (biLM), which is pre-trained on a large text corpus. They can be easily added to existing models and significantly improve the state of the art across a broad range of challenging NLP problems, including question answering, textual entailment and sentiment analysis.
 
 #### Models
-- [English model](http://vectors.nlpl.eu/repository/#) -ELMo model trained on English CoNLL17 corpus. The model contains 1024-dimensional vectors.
+- [English model](http://vectors.nlpl.eu/repository/#) - ELMo model trained on English CoNLL17 corpus. The model contains 1024-dimensional vectors.
 - [German model](http://vectors.nlpl.eu/repository/#) - ELMo model trained on German CoNLL17 corpus. The model contains 1024-dimensional vectors.
 - [Spanish model](http://vectors.nlpl.eu/repository/#) - ELMo model trained on Spanish CoNLL17 corpus. The model contains 1024-dimensional vectors.
 - [Russian model](http://vectors.nlpl.eu/repository/#) - ELMo model trained on Russian CoNLL17 corpus. The model contains 1024-dimensional vectors.
@@ -87,6 +88,19 @@ ELMo is a deep contextualized word representation that models both complex chara
 - [Estonian model](http://vectors.nlpl.eu/repository/#) - ELMo model trained on Estonian CoNLL17 corpus. The model contains 1024-dimensional vectors.
 - [Croatian model](http://vectors.nlpl.eu/repository/#) - ELMo model trained on Croatian CoNLL17 corpus. The model contains 1024-dimensional vectors.
 - [Slovenian model](http://vectors.nlpl.eu/repository/#) - ELMo model trained on Slovenian CoNLL17 corpus. The model contains 1024-dimensional vectors.
+
+#### ELMo Embeddia
+[ELMo language model](https://github.com/allenai/bilm-tf) used to produce contextual word embeddings, trained on large monolingual corpora for 7 languages: Slovenian, Croatian, Finnish, Estonian, Latvian, Lithuanian and Swedish.
+Each language's model was trained for approximately 10 epochs. Corpora sizes used in training range from over 270 M tokens in Latvian to almost 2 B tokens in Croatian. 
+About 1 million most common tokens were provided as vocabulary during the training for each language model. The model can also infer OOV words, since the neural network input is on the character level.
+
+- [Slovenian model](https://www.clarin.si/repository/xmlui/handle/11356/1277)
+- [Croatian model](https://www.clarin.si/repository/xmlui/handle/11356/1277)
+- [Finnish model](https://www.clarin.si/repository/xmlui/handle/11356/1277)
+- [Estonian model](https://www.clarin.si/repository/xmlui/handle/11356/1277)
+- [Lithuanian model](https://www.clarin.si/repository/xmlui/handle/11356/1277)
+- [Latvian model](https://www.clarin.si/repository/xmlui/handle/11356/1277)
+- [Swedish model](https://www.clarin.si/repository/xmlui/handle/11356/1277)
 
 ### BERT
 BERT, or Bidirectional Encoder Representations from Transformers, is a new method of pre-training language representations which obtains state-of-the-art results on a wide array of Natural Language Processing (NLP) tasks[5].
